@@ -1,14 +1,14 @@
 <!-- ══════════════════════════════════════════════════════════════ -->
-<!--   Anas Mahmoud — GitHub Profile README                         -->
+<!--   Anas Mahmoud — GitHub Profile README (updated from his CV)   -->
 <!--   Repo: anasKandil/anasKandil  →  file name must be README.md  -->
 <!-- ══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=180&section=header&text=Anas%20Mahmoud&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Front-End%20Developer%20%E2%80%94%20React%20%C2%B7%20Next.js%20%C2%B7%20TypeScript&descAlignY=58&descSize=17" alt="Anas Mahmoud — Front-End Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=180&section=header&text=Anas%20Mahmoud&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%94%20React%20%C2%B7%20Next.js%20%C2%B7%20TypeScript%20%C2%B7%20Node.js&descAlignY=58&descSize=17" alt="Anas Mahmoud — Full-Stack Developer" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=2563EB&center=true&vCenter=true&width=620&lines=I+build+fast%2C+clean+web+interfaces.;React+%2F+Next.js+is+my+playground.;Pixel-perfect%2C+responsive%2C+human-made.;Turning+ideas+into+real+products+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=2563EB&center=true&vCenter=true&width=640&lines=I+build+responsive%2C+high-performance+web+apps.;React+%2F+Next.js+on+the+front%2C+Node+%2F+Django+behind.;Real-time+dashboards+%26+interactive+3D+web.;Turning+ideas+into+real+products+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/github/followers/anasKandil?label=Followers&style=for-the-badge&color=2563eb&logo=github&logoColor=white" alt="Followers" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=anasKandil&label=Profile%20Views&color=06b6d4&style=for-the-badge" alt="Profile views" />
-<a href="https://github.com/anasKandil">
+<a href="https://www.linkedin.com/in/anas-kandil-8a5019359">
   <img src="https://img.shields.io/badge/Open%20to-Work%20%26%20Freelance-22c55e?style=for-the-badge" alt="Open to work" />
 </a>
 
@@ -29,20 +29,17 @@
 
 ```ts
 const anas = {
-  role:     "Front-End Developer",
+  name:     "Anas Mahmoud Mohamed Abd El Azim",
+  role:     "Full-Stack Developer",
   location: "Cairo, Egypt 🇪🇬",
-  study:    "Computer Science — MTI University (3rd year)",
-  stack:    ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-  focus:    ["Responsive UI", "Clean Code", "Real products, not demos"],
-  motto:    "Make it work, make it clean, make it look human-made.",
+  study:    "B.Sc. Computer Science — MTI University (2024 – Present)",
+  frontEnd: ["React.js", "Next.js", "TypeScript", "Tailwind CSS"],
+  backEnd:  ["Node.js", "Django", "Flask", "FastAPI"],
+  focus:    ["Responsive UI", "Real-time dashboards", "Interactive 3D web"],
 };
 ```
 
-- 🎓 **CS student** at MTI University & **DEPI (MCIT)** — React Front-End Track graduate track
-- 💼 Internships: **IT @ Ezz Steel** · **Front-End @ Next**
-- 🛠️ I build interfaces that are fast, responsive on *every* screen — phone, tablet and desktop
-- 🌱 Currently going deeper with **Next.js, TypeScript patterns & performance**
-- ⚡ Fun fact: I built a full multiplayer card game — **لعبة الفواكه** — just so I could play it with my friends online
+Full-Stack Developer and senior Computer Science student at the Faculty of Computers and Artificial Intelligence, certified through the **Digital Egypt Pioneers Initiative (DEPI)**. I build responsive, high-performance web applications and interactive 3D web experiences with React.js, Next.js, TypeScript and Tailwind CSS — including a real-time IoT sensor telemetry dashboard — with backend skills in Django, Flask and Node.js. Hands-on experience through internships at **Ezzsteel** and **Next Academy**, plus freelance client projects.
 
 ---
 
@@ -50,32 +47,44 @@ const anas = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&theme=dark&perline=7" alt="Core stack" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux&theme=dark&perline=8" alt="Frontend" />
 <br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,nodejs,vite,npm&theme=dark&perline=7" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=python,django,flask,fastapi,nodejs,mongodb,firebase,threejs&theme=dark&perline=8" alt="Backend and data" />
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,blender,vercel,netlify&theme=dark&perline=6" alt="Tools" />
 
 </div>
 
 | Area | What I use |
 | :--- | :--- |
-| **Core** | React · Next.js · TypeScript · JavaScript (ES6+) |
-| **Styling** | Tailwind CSS · CSS3 · Responsive / Mobile-first design |
-| **Tools** | Git & GitHub · VS Code · Figma · Vite · npm |
-| **Practices** | Component-driven UI · Clean, split, maintainable code · REST APIs |
+| **Frontend** | React.js · Next.js · TypeScript · JavaScript (ES6+) · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Class Variance Authority (CVA) · Responsive Design · Redux Toolkit · React Context API · Custom Hooks |
+| **Backend** | Python · Django · Flask · FastAPI · Node.js · RESTful API integration · Automation scripting |
+| **AI & ML** | GenAI & NLP APIs · Machine Learning |
+| **Databases & Data** | SQL · MongoDB · Firebase · Real-time sensor telemetry dashboards · Live data visualization |
+| **3D & Interactive Web** | Three.js · React Three Fiber (R3F) · Drei · Blender (3D asset modeling) |
+| **Tools** | Git · GitHub · VS Code · Vercel · Netlify |
 
 ---
 
-## 🚀 Featured Projects
+## 💼 Experience
 
-| Project | What it is | Stack |
+| Role | Where | When |
 | :--- | :--- | :--- |
-| **🏭 Digital Twin** | Live digital-twin dashboard that mirrors real systems in real time | React · TypeScript |
-| **📡 IoT Monitor** | IoT monitoring interface — live device data, clean and readable at a glance | React · APIs |
-| **✅ My Tasks** | Task manager built for actual daily use — simple, fast, no bloat | React · Tailwind |
-| **🍪 Cookies Store** | Full storefront UI — menu, filters, cart & box builder with discounts | Next.js · Tailwind |
-| **🍓 لعبة الفواكه** | Multiplayer fruit card game — rooms, WebSockets, bots & real-time play | Node.js · WebSockets · JS |
+| **Freelance Front-End Developer** | Self-Employed (Khamsat & Nafezly) | Oct 2025 – Present |
+| **Summer Intern** | Ezzsteel | Aug 2026 |
+| **Software Development Intern** | Next Academy (On-site) | Jul 2026 |
 
-> 💡 Every project above started as *"can I actually build this?"* — and ended as a working product.
+- **Freelance:** Designed and deployed custom web applications, interactive portfolios, and high-converting landing pages using React.js, Next.js, and Tailwind CSS with clean, maintainable architecture.
+- **Ezzsteel:** Completed the Summer Internship Program — hands-on exposure to enterprise IT infrastructure, industrial software systems, and professional engineering workflows.
+- **Next Academy:** Collaborated on UI component design, state management, and responsive layouts.
+
+---
+
+## 🎓 Education & Certifications
+
+- 🎓 **B.Sc. in Computer Science** — Faculty of Computers and Artificial Intelligence, Modern University for Technology and Information (MTI) · 2024 – Present
+- 🏅 **DEPI Certified: React Frontend Web Developer (MCIT)** — presented and pitched the final project · Jun 2025 – Dec 2025
+- 🗣️ **Languages:** Arabic (Native) · English
 
 ---
 
@@ -143,14 +152,16 @@ Then run it once from the **Actions** tab.
 <a href="https://github.com/anasKandil">
   <img src="https://img.shields.io/badge/GitHub-anasKandil-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<!-- TODO: replace YOUR-LINKEDIN-URL below with your exact LinkedIn profile link -->
-<a href="YOUR-LINKEDIN-URL">
+<a href="https://www.linkedin.com/in/anas-kandil-8a5019359">
   <img src="https://img.shields.io/badge/LinkedIn-Anas%20Kandil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:aanoos8612000@gmail.com">
+  <img src="https://img.shields.io/badge/Email-aanoos8612000%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <br/><br/>
 
-**Building something cool? Need a front-end dev who actually cares about the details?**
+**Building something cool? Need a developer who actually cares about the details?**
 **My inbox is open — let's talk.**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:0f172a&height=110&section=footer" alt="" />
